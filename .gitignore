@@ -1,0 +1,89 @@
+############################
+# UNITY CORE
+############################
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+Recordings/
+
+*.log
+sysinfo.txt
+
+############################
+# UNITY AUTO-GENERATED IDE FILES
+############################
+
+.vs/
+.idea/
+.consulo/
+.gradle/
+ExportedObj/
+
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+############################
+# UNITY CRASH / DEBUG
+############################
+
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+############################
+# BUILDS (DO NOT COMMIT)
+############################
+
+*.apk
+*.aab
+*.app
+*.unitypackage
+*.unitypackage.meta
+
+############################
+# ADDRESSABLES GENERATED
+############################
+
+Assets/AddressableAssetsData/*/*.bin*
+Assets/StreamingAssets/aa.meta
+Assets/StreamingAssets/aa/*
+
+############################
+# DOTWEEN (AUTO GENERATED CACHE ONLY)
+############################
+
+# DOTween generates ASMDEF cache & temp files
+Assets/Demigiant/DOTween/Modules/UnityVersion.txt
+Assets/Demigiant/DOTween/DOTweenSettings.asset.meta.backup
+
+############################
+# RIDER / JETBRAINS
+############################
+
+Assets/Plugins/Editor/JetBrains*
+
+############################
+# OS FILES
+############################
+
+.DS_Store
+Thumbs.db
+desktop.ini
